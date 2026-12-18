@@ -4,21 +4,21 @@ cask "vramless" do
 
   on_macos do
     on_arm do
-      sha256 "c764aa8c3e29124607ca811b0fba36176a2ea90eace0c564f1bad00a9847c38c"
+      sha256 "cc834575a6db9c0688dfaea884ac84049a62dc8a0afa07a13a485918df2f5fa9"
       url "https://github.com/momoElbn/vramless/releases/download/v#{version}/vramless_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "e4afb639eb7f0e2599092728287e6bee50d79cfb354f6d1af2fc2f19178db22a"
+      sha256 "2b25ea7d16d10194d444414dad17fd7c80f69357cb0358e92ee6a4ae23c75e6e"
       url "https://github.com/momoElbn/vramless/releases/download/v#{version}/vramless_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "15164f9095d5b611a5f509538d071bd0b9a0cae26efb8a16af30a353b803142b"
+      sha256 "6ebb92bc35327032a6393267c44fb61e3b2b897f85863506519ec4ef528dedb0"
       url "https://github.com/momoElbn/vramless/releases/download/v#{version}/vramless_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "ce4445fb75b1bd88643a2686d667d8ff2efb6ba3ff0739c86e92c082cf8ee8de"
+      sha256 "c72b286183d998ccda333a59c45e985dc10a0e5c5f273d984b8d1b19b2d3cb8e"
       url "https://github.com/momoElbn/vramless/releases/download/v#{version}/vramless_#{version}_linux_amd64.tar.gz"
     end
   end

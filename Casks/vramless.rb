@@ -1,11 +1,11 @@
 # Written by packaging/macos/cask.sh in momoElbn/vramless. Don't edit it here.
 cask "vramless" do
-  version "0.9.1"
+  version "0.9.2"
 
   on_macos do
-    sha256 "266cb33becb780a47571a2f2b0ec9a448cb95f29aaa96ccdd2fdecfa258c3625"
+    sha256 "eeb8d31e7175d3528dfd66a3a35935edef2f171b57825e69cc5c5cb32d8fa578"
 
-    url "https://github.com/momoElbn/vramless/releases/download/v0.9.1/Vramless-macOS.dmg"
+    url "https://github.com/momoElbn/vramless/releases/download/v0.9.2/Vramless-macOS.dmg"
 
     app "Vramless.app"
     binary "#{appdir}/Vramless.app/Contents/Resources/bin/vramless"
@@ -17,12 +17,12 @@ cask "vramless" do
   end
   on_linux do
     on_arm do
-      sha256 "20edc9eba8c1d78cde8c97edca6b4330c6d291da93ea62e9a070f701bde407a8"
-      url "https://github.com/momoElbn/vramless/releases/download/v0.9.1/vramless_#{version}_linux_arm64.tar.gz"
+      sha256 "4c3c863e9005c7ee6c710a81d4760b6b31c8f3395c7ee0ad2984b4bdf5550998"
+      url "https://github.com/momoElbn/vramless/releases/download/v0.9.2/vramless_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "aeabd4e09ed114cb93f5cd23cc40ab0c15cc65b0cf94838ebb752e8bc86e9bdb"
-      url "https://github.com/momoElbn/vramless/releases/download/v0.9.1/vramless_#{version}_linux_amd64.tar.gz"
+      sha256 "adb13addf5f0d730e35ce3813c58bd22134a737299604a9644b399e328815527"
+      url "https://github.com/momoElbn/vramless/releases/download/v0.9.2/vramless_#{version}_linux_amd64.tar.gz"
     end
 
     binary "vramless"
